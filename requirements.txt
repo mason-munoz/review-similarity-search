@@ -1,0 +1,6 @@
+openai
+chromadb
+streamlit
+pandas
+kagglehub
+python-dotenv
